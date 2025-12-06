@@ -15,7 +15,6 @@ public class LandingStep {
 
     public void userOpenUrl(String url){
         mainDto.getDriver().get(url);
-//        ElementUtils.waitForPageToBeReady(mainDto, 20);
         mainDto.getDriver().manage().window().maximize();
     }
 }
